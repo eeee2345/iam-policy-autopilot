@@ -198,3 +198,4 @@ fn regenerate_service_names() {
 
     println!("Written {} entries to {}", pairs.len(), dst.display());
 }
+// ci verify
